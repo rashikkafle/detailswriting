@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="/javascripts/index.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+
+<div class="w-full h-screen bg-zinc-300">
+    <div class="p-2 border-1 bg-zinc-200 ">
+        <h1 class="bg-blue-100"> heyy</h1>
+ <form action="/create" method="post">
+  <input
+  name="title"
+class="w-full bg-white mx-3 my-2 p-1 "
+type="text"
+placeholder="enter a task"
+/>
+
+<textarea
+name="details"
+class="w-full bg-white mx-3 my-2 p-1 rounded-md"
+placeholder="describe your task"
+>
+</textarea>
+<input
+class="bg-blue-100 rounded-xd "
+type="submit" value="Create task" placeholder="submit task"/>
+ </form>
+
+
+
+<div class="m-3 border-1 bg-green-300">
+    <% if(files.length >0){%>
+        <% files.forEach((val)=>{ %>
+          <div class="bg-green-100 border-1 m-1 flex flex-wrap">
+          <p><%= val %></p>
+          <a href='./files/<%=val %>' class="text-blue-500 flex m-1">Read more</a>
+
+          </div>
+        <% })%>
+   <%  }else{ %>
+   <p> No text</p>
+  <% } %>
+
+    
+</div>
+    </div>
+</div>
+</body>
+</html>
